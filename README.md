@@ -6,7 +6,6 @@
 
 | Файл | Зміст |
 |---|---|
-| `prototype/hifi.html` | Hi-Fi прототип: 4 фрейми (сторінка гри, Press kit, матриця станів, модальне вікно). Імпорт у Figma — плагін html.to.design, назви шарів у `data-name` |
 | `img/hifi-game-page.png` | Сторінка гри Drip Logic, 1440 px |
 | `img/hifi-press-kit.png` | Сторінка Press kit зі сповіщенням |
 | `img/hifi-modal-demo.png` | Модальне вікно завантаження демо |
